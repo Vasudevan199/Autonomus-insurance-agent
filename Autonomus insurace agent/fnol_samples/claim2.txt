@@ -1,0 +1,19 @@
+Policy Number: POL-67890
+Policyholder Name: Suresh Patel
+Policy Effective Dates: 01-02-2024 to 31-01-2025
+
+Incident Date: 05-11-2024
+Incident Time: 22:15
+Incident Location: Bengaluru, Karnataka
+Incident Description: Accident appears inconsistent and possibly staged. Fraud suspected.
+
+Claimant: Suresh Patel
+Contact Details: 9123456789
+
+Asset Type: Bike
+Asset ID: KA05XY4321
+Estimated Damage: 40000
+
+Claim Type: Vehicle
+Attachments: CCTV footage
+Initial Estimate: 40000

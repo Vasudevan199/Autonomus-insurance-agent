@@ -1,0 +1,19 @@
+Policy Number: POL-12345
+Policyholder Name: Ravi Kumar
+Policy Effective Dates: 01-01-2024 to 31-12-2024
+
+Incident Date: 15-10-2024
+Incident Time: 18:30
+Incident Location: Chennai, Tamil Nadu
+Incident Description: Minor car accident at traffic signal. No injury reported.
+
+Claimant: Ravi Kumar
+Contact Details: 9876543210
+
+Asset Type: Car
+Asset ID: TN09AB1234
+Estimated Damage: 18000
+
+Claim Type: Vehicle
+Attachments: Photos of damaged bumper
+Initial Estimate: 18000

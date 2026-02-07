@@ -1,0 +1,19 @@
+Policy Number: POL-54321
+Policyholder Name: Anjali Mehta
+Policy Effective Dates: 01-03-2024 to 28-02-2025
+
+Incident Date: 20-10-2024
+Incident Time: 09:45
+Incident Location: Pune, Maharashtra
+Incident Description: Road accident resulting in leg injury to the claimant.
+
+Claimant: Anjali Mehta
+Contact Details: 9988776655
+
+Asset Type: Car
+Asset ID: MH12CD9876
+Estimated Damage: 60000
+
+Claim Type: Injury
+Attachments: Medical reports
+Initial Estimate: 60000
